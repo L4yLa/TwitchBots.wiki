@@ -13,4 +13,4 @@ Twitch配信者向けの[チャットボット](https://ja.wikipedia.org/wiki/%E
 # ReceptionBotの導入方法
 [https://github.com/L4yLa/TwitchBots](https://github.com/L4yLa/TwitchBots)
 のページ上で、Code -> Download ZIPで一式まるごとDLできます。
-!(wiki/images/get_bot.png)
+![ダウンロード方法](wiki/images/get_bot.png)
