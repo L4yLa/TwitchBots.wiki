@@ -15,4 +15,4 @@ Twitch配信者向けの[チャットボット](https://ja.wikipedia.org/wiki/%E
 
 のページ上で、Code -> Download ZIPで一式まるごとDLできます。
 
-![ダウンロード方法](wiki/images/get_bot.png)
+![ダウンロード方法](https://github.com/L4yLa/TwitchBots/wiki/images/get_bot.png)
