@@ -10,3 +10,6 @@ Twitch配信者向けの[チャットボット](https://ja.wikipedia.org/wiki/%E
 * イベント時にキーボード入力を模倣できます。
 * 任意の文字から始まるコマンドを追加できます。
 
+# ReceptionBotの導入方法
+[https://github.com/L4yLa/TwitchBots](https://github.com/L4yLa/TwitchBots)
+で、Code -> Download ZIPで一式まるごどDLできます。
