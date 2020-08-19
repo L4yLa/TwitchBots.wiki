@@ -11,8 +11,18 @@ Twitch配信者向けの[チャットボット](https://ja.wikipedia.org/wiki/%E
 * 任意の文字から始まるコマンドを追加できます。
 
 # ReceptionBotの導入方法
-[https://github.com/L4yLa/TwitchBots](https://github.com/L4yLa/TwitchBots)
-
-のページ上で、Code -> Download ZIPで一式まるごとDLできます。
+* [https://github.com/L4yLa/TwitchBots](https://github.com/L4yLa/TwitchBots)のページ上で、Code -> Download ZIPで一式まるごとDLできます。
 
 ![ダウンロード方法](https://github.com/L4yLa/TwitchBots/wiki/images/get_bot.png)
+
+* readme.mdに従って必要情報を取得し、以下の情報を.envファイルに追記します。
+  * TMI_TOKEN：OAuthパスワード（botのアカウントを連携してください）
+  * CLIENT_ID：Twitch DevelopersのクライアントID
+  * BOT_NICK：botのアカウント名
+  * BOT_PREFIX：コマンドの先頭文字（デフォルトは'!'です）
+  * CHANNEL：#参加するチャンネル名
+
+* Botと同じディレクトリに、"beep.wav"というファイル名で通知音のwaveファイルを配置します。
+  * そのうち著作権上の問題が無いものを用意して追加します。
+
+* Receptionbotの起動 または Run_Receptionbot のショートカットをダブルクリックして起動します。
